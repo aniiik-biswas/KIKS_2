@@ -40,23 +40,6 @@ HTML5 for structure, CSS3 for styling and responsive layout, JavaScript for menu
 ## 8. AI use
 AI assistance may be used to brainstorm page structure, generate initial code, improve wording and debug issues. The student will review, test and customise the output. Business facts, menu details, images and final content must be confirmed with the owner.
 
-## 9. Owner interview — to complete after permission
-1. What is the story and background of the cafe?
-2. What are the current menu categories and signature items?
-3. Which menu items, prices and descriptions may be displayed?
-4. Who are the main customer groups?
-5. What should the website help customers do?
-6. What are the approved address, phone number, email and opening hours?
-7. Does the cafe have a logo, colours or brand guidelines?
-8. May the project use the cafe's name, logo, menu and photographs?
-9. Does the owner want enquiries, table reservations, delivery links or another feature?
-10. Does the owner approve the final website being publicly hosted as a student project?
-
-## 10. Verification and permissions
-No owner interview has yet been conducted and no permission is implied. Obtain approval before using non-public business information, logos or owner/customer photographs. Confirm all contact details, hours, menu items, prices and claims directly with the business. The current website uses placeholder stock imagery and illustrative copy.
-
 ## 11. Expected outcome
 A responsive, multi-section website concept that introduces Matir Putul Cafe, presents owner-approved information and offers a convenient way for visitors to find and contact the business. The final live link and source-code repository will be added after testing and owner approval.
 
----
-**Prepared as an academic project proposal. All business-specific information remains subject to owner verification and approval.**
